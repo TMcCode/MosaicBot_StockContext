@@ -26,6 +26,16 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Stock Context",
   description: "Portfolio and watchlist earnings context",
+  robots: {
+    index: false,
+    follow: false,
+    nocache: true,
+    googleBot: {
+      index: false,
+      follow: false,
+      noimageindex: true,
+    },
+  },
   icons: {
     icon: [{ url: "/icon.png", type: "image/png" }],
     shortcut: "/favicon.ico",

@@ -9,15 +9,15 @@ In **DNS → Records**:
 
 | Type | Name | Content | Proxy |
 |------|------|---------|-------|
-| `A` | `@` | `185.199.108.153` | DNS only (grey) recommended for GitHub Pages |
+| `A` | `@` | `185.199.108.153` | **Proxied** (orange) for Bot Fight / rate limits — see [SCRAPE_HARDENING.md](./SCRAPE_HARDENING.md) |
 | `A` | `@` | `185.199.109.153` | same |
 | `A` | `@` | `185.199.110.153` | same |
 | `A` | `@` | `185.199.111.153` | same |
-| `CNAME` | `www` | `tmccode.github.io` | DNS only or proxied |
+| `CNAME` | `www` | `tmccode.github.io` | Proxied |
 
 Optional: **Redirect rule** `www.stockcontext.info` → `https://stockcontext.info` (301).
 
-> GitHub’s apex A records are required for `stockcontext.info` without `www`. If SSL errors appear with orange-cloud proxy, switch those records to **DNS only** first; re-enable proxy after Pages shows a valid certificate.
+> GitHub’s apex A records are required for `stockcontext.info` without `www`. SSL/TLS mode: **Full** (strict once Pages cert is valid). If SSL errors appear with orange-cloud proxy, switch those records to **DNS only** first; re-enable proxy after Pages shows a valid certificate. Anti-scrape controls only work while proxied.
 
 ## 2. GitHub Pages (repo `MosaicBot_StockContext`)
 

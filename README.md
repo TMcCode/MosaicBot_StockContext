@@ -61,6 +61,7 @@ python -m stockcontext_jobs.publish_stockcontext   # same entrypoint as Cloud Ru
 | `NEXT_PUBLIC_SITE_URL` | `https://stockcontext.info` |
 | `NEXT_PUBLIC_SUPABASE_URL` | Same Supabase project as stockthemes.ai (optional; enables sign-in + read sync) |
 | `NEXT_PUBLIC_SUPABASE_ANON_KEY` | Supabase anon key (public; RLS protects rows) |
-
-Sign-in and read-state setup: [docs/AUTH_READ_STATE.md](docs/AUTH_READ_STATE.md).
 | R2 secrets (CI) | Same as stockthemes — prefix `stockcontext/` |
+
+Sign-in and read-state setup: [docs/AUTH_READ_STATE.md](docs/AUTH_READ_STATE.md).  
+Scrape hardening (no signup wall): [docs/SCRAPE_HARDENING.md](docs/SCRAPE_HARDENING.md).
