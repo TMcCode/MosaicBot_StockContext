@@ -45,7 +45,7 @@ function KeyMetricsCombinedBlockTable({ block }: { block: MetricsCombinedBlock }
         <thead>
           <tr className="metrics-combined-group-row">
             <th colSpan={3} className="metrics-group-label metrics-group-krm">
-              Key reported metrics
+              Key metrics &amp; guidance
             </th>
             {showRerating ? (
               <th colSpan={3} className="metrics-group-label metrics-group-rerating">
@@ -60,7 +60,7 @@ function KeyMetricsCombinedBlockTable({ block }: { block: MetricsCombinedBlock }
           </tr>
           <tr>
             <th className="col-medium">Metric</th>
-            <th className="col-narrow">Last period</th>
+            <th className="col-narrow">Last period / prior guide</th>
             <th className="col-wide metrics-col-krm">Why it matters</th>
             {showRerating ? (
               <>
@@ -71,7 +71,7 @@ function KeyMetricsCombinedBlockTable({ block }: { block: MetricsCombinedBlock }
             ) : null}
             {showResults ? (
               <>
-                <th className="col-medium metrics-col-results">Actual reported</th>
+                <th className="col-medium metrics-col-results">Actual / new guide</th>
                 <th className="col-narrow metrics-col-results">Hit target?</th>
                 <th className="col-wide metrics-col-results">Notes</th>
               </>
